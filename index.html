@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- <link rel="stylesheet" type="text/css" href="css/style.css"> -->
+    <link rel="stylesheet" type="text/css" href="./style.css">
     <link href="https://fonts.googleapis.com/css?family=Poppins" rel="stylesheet">
     <title>Blog podróżniczy – moje przygody</title>
   </head>
@@ -169,7 +169,7 @@
           <p><a href="https://www.openstreetmap.org/#map=15/41.895/12.486" target="_blank" rel="noopener">Otwórz mapę centrum Rzymu w OpenStreetMap</a></p>
 
           <figure>
-            <svg viewBox="0 0 600 180" width="600" height="180" style="max-width: 100%; height: auto" role="img" aria-labelledby="tytul-trasy-svg">
+            <svg class="schemat" viewBox="0 0 600 180" width="600" height="180" role="img" aria-labelledby="tytul-trasy-svg">
               <title id="tytul-trasy-svg">Schemat spaceru po Rzymie</title>
               <polyline points="85,105 300,60 515,105" fill="none" stroke="#145a83" stroke-width="5" />
               <g fill="#145a83">
@@ -187,7 +187,7 @@
           </figure>
 
           <figure>
-            <canvas id="trasa-canvas" width="600" height="180" style="max-width: 100%; height: auto" role="img" aria-label="Schemat spaceru po Rzymie">
+            <canvas class="schemat" id="trasa-canvas" width="600" height="180" role="img" aria-label="Schemat spaceru po Rzymie">
               Schemat spaceru po Rzymie. Kolejność przystanków podano pod rysunkiem.
             </canvas>
             <figcaption>Trasa spaceru: Koloseum → Piazza Venezia → Panteon</figcaption>
@@ -351,7 +351,7 @@
         if (context) {
           const stops = [
             { name: "Koloseum", x: 85, y: 105 },
-            { name: "Piazza Venezia", x: 300, y: 60 },
+            { name: "Piazza Venezia", x: 300, y: 40 },
             { name: "Panteon", x: 515, y: 105 },
           ];
           const [start, ...remainingStops] = stops;
